@@ -1,2 +1,36 @@
-# EV-BMS-Internship
-Modular Battery Management Engine Design – EV Battery Management System Internship Project.
+EV Battery Management System (EV-BMS)
+
+Internship Project – Elevence Skills Technology
+
+Project Overview
+
+This project demonstrates a modular Battery Management System (BMS) using ESP32 and Arduino C++ in the Wokwi simulation environment.
+
+Project Modules
+
+1. Modular Battery Management Engine
+2. Non-Blocking Protection Relay and Safety System
+3. Flicker-Free LCD Display Engine
+4. Fault State Machine with Structured Recovery
+5. Event-Driven Telemetry and Live Dashboard
+6. Enterprise Analytics and Decision Dashboard
+
+Technologies Used
+
+- ESP32
+- Embedded C++
+- Arduino IDE
+- Wokwi Simulation
+- GitHub
+
+Testing
+
+The battery monitoring, adaptive analysis, protection logic, LCD display, and fault state machine were tested using simulated battery-cell voltage values.
+
+Safety Notice
+
+This is an educational simulation project. It is not certified for controlling real battery systems.
+
+Author
+
+B.Tech – Electronics and Communication Engineering
