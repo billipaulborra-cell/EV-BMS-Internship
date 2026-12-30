@@ -42,3 +42,9 @@ B.Tech – Electronics and Communication Engineering
 [Open Wokwi Simulation](https://wokwi.com/projects/484842558098121729)
 ### Step 3 – Adaptive Battery Analysis
 [Open Wokwi Simulation](https://wokwi.com/projects/484844318630239233)
+### Step 4 – Non-Blocking Protection Relay System
+[Open Wokwi Simulation](https://wokwi.com/projects/484844802374074369)
+### Step 5 – Flicker-Free LCD Display Engine
+[Open Wokwi Simulation](https://wokwi.com/projects/484851892211723265)
+### Step 6 – Fault State Machine and Structured Recovery
+[Open Wokwi Simulation](https://wokwi.com/projects/484852478233639937)
