@@ -34,3 +34,11 @@ This is an educational simulation project. It is not certified for controlling r
 Author
 
 B.Tech – Electronics and Communication Engineering
+## Wokwi Simulation Projects
+
+### Step 1 – Basic 4-Cell Battery Monitoring
+[Open Wokwi Simulation](https://wokwi.com/projects/484842558098121729)
+### Step 2 – Scalable 8-Cell Battery Analysis
+[Open Wokwi Simulation](https://wokwi.com/projects/484842558098121729)
+### Step 3 – Adaptive Battery Analysis
+[Open Wokwi Simulation](https://wokwi.com/projects/484844318630239233)
